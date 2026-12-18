@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Complaint Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">⚡ PowerCare</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#register">Register Complaint</a>
+        <a href="#track">Track Complaint</a>
+        <a href="admin.php">Admin</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Electricity Complaint Management System</h1>
+    <p>Report electricity problems and track your complaints online.</p>
+    <a href="#register" class="hero-btn">Register Complaint</a>
+</section>
+
+<section class="container" id="register">
+    <h2>Register Your Complaint</h2>
+    <p class="subtitle">Please enter your details below.</p>
+
+    <form id="complaintForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+
+        <input type="email" id="email" placeholder="Email Address" required>
+
+        <input type="tel" id="mobile" placeholder="Mobile Number"
+               pattern="[0-9]{10}" maxlength="10" required>
+
+        <textarea id="address" placeholder="Complete Address" required></textarea>
+
+        <select id="category" required>
+            <option value="">Select Complaint Category</option>
+            <option>Power Outage</option>
+            <option>Electricity Bill Issue</option>
+            <option>Meter Problem</option>
+            <option>Voltage Fluctuation</option>
+            <option>Damaged Electric Line</option>
+            <option>Other</option>
+        </select>
+
+        <textarea id="description"
+                  placeholder="Describe your complaint"
+                  required></textarea>
+
+        <button type="submit">Submit Complaint</button>
+    </form>
+
+    <div id="result"></div>
+</section>
+
+<section class="container track" id="track">
+    <h2>Track Your Complaint</h2>
+    <p class="subtitle">Enter your complaint ID to check its status.</p>
+
+    <div class="track-box">
+        <input type="text" id="trackId"
+               placeholder="Enter Complaint ID">
+        <button onclick="trackComplaint()">Track</button>
+    </div>
+
+    <div id="trackResult"></div>
+</section>
+
+<footer>
+    <p>© 2026 PowerCare | Electricity Complaint Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
